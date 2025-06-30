@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3dydg6bdkpj5"]
+
+[ext_resource type="Texture2D" uid="uid://cdrdr0gtn2wg4" path="res://Assets/Graphics/icon.svg" id="1_5iuvu"]
+
+[node name="CppTest" type="Node"]
+
+[node name="Sprite2D" type="GDExample" parent="."]
+position = Vector2(24.2705, 14.39)
+texture = ExtResource("1_5iuvu")
+
+[node name="Camera2D" type="Camera2D" parent="."]

@@ -1,0 +1,59 @@
+AlignAfterOpenBracket: DontAlign
+AlignConsecutiveDeclarations: 'false'
+AlignEscapedNewlines: Left
+AllowShortBlocksOnASingleLine: 'false'
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Inline
+AllowShortLoopsOnASingleLine: false
+AlwaysBreakAfterReturnType: None
+BreakBeforeBraces: Custom
+BreakConstructorInitializers: AfterColon 
+ColumnLimit: '128'
+CompactNamespaces: 'false'
+DerivePointerAlignment: 'false'
+FixNamespaceComments: 'true'
+Language: Cpp
+IndentGotoLabels: true
+NamespaceIndentation: None
+ReflowComments: 'true'
+TabWidth: '4'
+UseTab: Never
+SpacesInParentheses: true
+SpaceBeforeParens: Never
+ReferenceAlignment: Left
+IndentCaseLabels: True
+BraceWrapping:
+    AfterCaseLabel: true
+    AfterClass: true
+    AfterEnum: true
+    AfterFunction: true
+    AfterNamespace: true
+    AfterStruct: true
+    AfterUnion: true
+    AfterExternBlock: true
+    BeforeCatch: true
+    BeforeElse: true
+    BeforeLambdaBody: true
+    BeforeWhile: true
+    AfterControlStatement: Always
+BreakStringLiterals: true
+LambdaBodyIndentation: Signature
+MaxEmptyLinesToKeep: 1
+PointerAlignment: Left
+IndentWidth: 4
+IndentAccessModifiers: false
+AccessModifierOffset: -4
+IndentExternBlock: NoIndent
+Cpp11BracedListStyle: false
+EmptyLineAfterAccessModifier: Always
+SpacesInCStyleCastParentheses: true
+SpaceAfterCStyleCast: true
+AlignConsecutiveAssignments: true
+AlwaysBreakTemplateDeclarations: true
+SpaceAfterTemplateKeyword: false
+AlignConsecutiveMacros: true
+SpaceAfterLogicalNot: true
+IncludeIsMainRegex: 'IGNORE_REGEX' #Issue in Clang; without this option, includes are sorted in wrong order
+InsertNewlineAtEOF: true

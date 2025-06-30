@@ -1,0 +1,47 @@
+{
+    "configurations": [
+    {        
+        "name": "GDScript: Launch Project",
+        "type": "godot",
+        "request": "launch",
+        "project": "",
+        "debug_collisions": false,
+        "debug_paths": false,
+        "debug_navigation": false,
+        "preLaunchTask" : "BuildExtention",
+        "additional_options": ""
+    },
+    {
+      "name": "Attach to Godot (GDB) Linux",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${config:godotTools.editorPath.godot4}",
+       "args": [ "--path", "${workspaceFolder}" ],
+      "MIMode": "gdb",
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "miDebuggerPath": "${config:gdbPath}",
+      "stopAtEntry": false,
+      "preLaunchTask" : "BuildExtention"
+    },
+    {
+        "name": "GDScript: Launch IDE",
+        "type": "godot",
+        "request": "launch",
+        "project": "",
+        "debug_collisions": false,
+        "debug_paths": false,
+        "debug_navigation": false,
+        "additional_options": ""
+    }
+    ],
+    "buildPresets": [
+        {
+            "name": "mvs-debug",
+            "displayName": "Visual Studio Community 2022 Release - amd64 - Debug",
+            "configurePreset": "mvs",
+            "configuration": "Debug"
+        }
+    ]
+}

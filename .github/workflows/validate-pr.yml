@@ -1,0 +1,26 @@
+---
+name: Validate Pull-Request
+
+on:
+  pull_request:
+    types: [opened, reopened, ready_for_review, unlocked, synchronize]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  conventional-commit:
+    name: Conventional Commit
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: read
+    steps:
+      - uses: Namchee/conventional-pr@a6f50a1a97809e18975759853b67e45246005369 # v0.15.6
+        with:
+          access_token: ${{ secrets.GITHUB_TOKEN }}
+          body: false
+          bot: false
+          draft: false
+          issue: false
+          close: false

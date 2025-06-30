@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cmake",
+			"label": "CMake_Build",
+			"command": "build",
+			"targets": [
+				"all"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"problemMatcher": [],
+			"detail": "CMake build task"
+		},
+		{
+		"type": "cmake",
+		"label": "CMake_Install",
+		"command": "install",
+		"targets": [
+			"all"
+		]
+		},
+		{
+			"label": "BuildExtention",
+			"dependsOn": [
+				"CMake_Build",
+				"CMake_Install"
+			]
+		}
+	]
+}

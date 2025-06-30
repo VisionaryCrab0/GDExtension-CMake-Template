@@ -1,0 +1,15 @@
+[configuration]
+
+entry_symbol = "initialize_extension"
+compatibility_minimum = "4.1"
+
+[libraries]
+
+linux.debug.x86_64 = "res://Binaries/libcpp-native.linux.debug.so"
+linux.release.x86_64 = "res://Binaries/libcpp-native.linux.release.so"
+;uncomment for mingw cross build
+;windows.debug.x86_64 = "res://Binaries/libcpp-native.windows.debug.dll"
+;windows.release.x86_64 = "res://Binaries/libcpp-native.windows.release.dll"
+;uncomment for native windows build
+windows.debug.x86_64 = "res://Binaries/cpp-native.windows.debug.dll"
+windows.release.x86_64 = "res://Binaries/cpp-native.windows.release.dll"5
