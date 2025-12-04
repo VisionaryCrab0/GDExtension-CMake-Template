@@ -7,9 +7,8 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 
 set(CMAKE_INSTALL_PREFIX ${CMAKE_CURRENT_SOURCE_DIR} CACHE PATH "Directory to deploy to" FORCE)
-set(DEPENDENCIES_PATH Dependencies)
 
-add_subdirectory(${DEPENDENCIES_PATH}/godot-cpp)
+add_subdirectory(Dependencies)
 add_subdirectory(Sources)
 
 add_library(${PROJECT_NAME} SHARED)

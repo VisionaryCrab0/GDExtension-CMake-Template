@@ -85,6 +85,6 @@
         "forward_list": "cpp",
         "valarray": "cpp"
     },
-    "godotTools.editorPath.godot4": "/opt/godot4/bin/godot.linuxbsd.editor.x86_64",
+    "godotTools.editorPath.godot4": "c:\\DEV\\GDT\\godot\\bin\\godot.windows.editor.x86_64.exe",
     "gdbPath" : "/usr/bin/gdb"
 }
